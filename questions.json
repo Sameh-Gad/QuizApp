@@ -1,0 +1,27 @@
+[
+  {
+    "title": "What does HTML stand for?",
+    "answer_1": "Hyper Text Markup Language",
+    "answer_2": "Home Tool Markup Language",
+    "answer_3": "Hyperlinks and Text Markup Language",
+    "answer_4": "Hyperlinking Text Mark Language",
+    "right_answer": "Hyper Text Markup Language"
+  },
+  {
+    "title": "Who is making the Web standards?",
+    "answer_1": "Mozilla",
+    "answer_2": "Microsoft",
+    "answer_3": "The World Wide Web Consortium",
+    "answer_4": "Google",
+    "right_answer": "The World Wide Web Consortium"
+  },
+
+  {
+    "title": "Which attribute specifies an alternate text for an image if the image cannot be displayed?",
+    "answer_1": "title",
+    "answer_2": "alt",
+    "answer_3": "src",
+    "answer_4": "desc",
+    "right_answer":"alt"
+  }
+]
