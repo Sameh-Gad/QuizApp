@@ -115,8 +115,8 @@ const startCountdown = seconds => {
 
   state.countdownInterval = setInterval(() => {
     time--;
-    el.countdownEl.textContent = formatTime(time);
-    if (time < 0) checkAnswer();
+    el.countdownEl.textContent = formatTime(Math.max(time, 0));
+    if (time <= 0) checkAnswer();
   }, 1000);
 };
 
