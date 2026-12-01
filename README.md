@@ -2,6 +2,8 @@
 
 A multiple-choice quiz built with vanilla JavaScript. Questions are loaded from a JSON file, and each question has a 30 second countdown.
 
+A small JavaScript practice project built to apply DOM manipulation, event handling, and quiz logic.
+
 ## Features
 
 - Questions loaded from `questions.json`, so adding a question needs no code change
